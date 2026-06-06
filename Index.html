@@ -1,1 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecos | Acciones que transforman</title>
 
+    <!-- Favicon (logo en la pestaña) -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <style>
+        :root {
+            --color-fondo: linear-gradient(135deg, #e8f5e9, #f4f7f6);
+            --color-texto: #2c3e50;
+            --color-acento: #3a7a5e;
+            --color-boton: #43a047;
+            --color-boton-hover: #2e7d32;
+            --fuente-principal: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--fuente-principal);
+            color: var(--color-texto);
+            background: var(--color-fondo);
+        }
+
+        header {
+            background: var(--color-acento);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        header img {
+            height: 50px;
+            vertical-align: middle;
+            margin-right: 10px;
+        }
+
+        header h1 {
+            display: inline-block;
+            font-size: 1.8em;
+            margin: 0;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 50px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            animation: fadeIn 1.5s ease;
+        }
+
+        main h2 {
+            color: var(--color-acento);
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        main p {
+            line-height: 1.8;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+
+        a {
+            display: inline-block;
+            padding: 14px 28px;
+            background-color: var(--color-boton);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        a:hover {
+            background-color: var(--color-boton-hover);
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #e0e0e0;
+            margin-top: 50px;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="Logo Ecos">
+        <h1>Ecos | Acciones que transforman</h1>
+    </header>
+
+    <main>
+        <h2>El desafío del calentamiento global</h2>
+        <h3>Aqui esta una breve explicacion sobre el calentamiento global:</h3>
+        <p>
+
+la contaminación industrial, el uso excesivo de productos químicos y la actividad humana masiva debilitan tanto la capa de ozono como el equilibrio térmico del planeta.
+        </p>
+
+        <!-- Botón directo al video -->
+        <a href="https://www.youtube.com/watch?v=p1EJBEn3HuQ" target="_blank">
+             Ver el video en YouTube
+        </a>
+    </main>
+
+    <footer>
+        © 2026 Ecos | Presentación de Calentamiento global HTML
+    </footer>
+</body>
+</html>
